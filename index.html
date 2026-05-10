@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <form action="">
+        <h1>Random Password Generator</h1>
+
+        <p id="pass"> Your password is </p>
+
+        <label>  
+            How long do you want your password to be (Max 15)? <input type="number" id="lengthInput" max="30" min="8">
+        </label>
+
+        <div></div>
+
+        <label>
+            Include Symbols Ex.) #,$" <input type="checkbox" id="symbolsCheck">
+        </label>
+
+        <div></div>
+
+        <label>
+            Include Numbers Ex.) 1,2,3 <input type="checkbox" id="numberCheck">
+        </label>
+
+        <div></div>
+
+        <label>
+            Include Uppercase Letters <input type="checkbox" id="upperCaseCheck">
+        </label>
+
+        <div></div>
+
+
+        <button type="button" id="genButton" onclick="createRandomPassword()"> Generate </button>
+
+    </form>
+
+
+
+
+    <script src="index.js"></script>
+
+</body>
+
+
+
+
+
+</html>
